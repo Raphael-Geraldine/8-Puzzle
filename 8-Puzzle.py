@@ -1,5 +1,3 @@
-# PRG047 - Processo seletivo programação
-
 # Bibliotecas que serão usadas
 import pygame
 from random import randint
